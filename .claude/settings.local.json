@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__list_organizations",
+      "mcp__1cf3e5a2-0869-4041-8dc5-77e69a47ce86__list_teams",
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__get_cost",
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__confirm_cost",
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__create_project",
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__get_project_url",
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__get_publishable_keys",
+      "mcp__b9040033-192d-40a9-be4c-3ae67a7e072a__apply_migration"
+    ]
+  }
+}
